@@ -1,0 +1,21 @@
+KALI NETHUNTER | ANDROID ADD-ON REFERENCE
+=========================================
+
+Save in  Kali NetHunter\
+Reference date  28 December 2026
+
+NetHunter is an Android platform with several editions. A Generic ARM64
+download does not replace a Redmi ROM, boot image or recovery.
+
+Kali mobile catalogue, NetHunter Generic section
+https://www.kali.org/get-kali/#kali-mobile
+
+Official overview and edition differences
+https://www.kali.org/docs/nethunter/
+
+The previous archive name was kali-nethunter-2026.3-generic-arm64-full.zip.
+It is not part of the MIUI root or custom ROM installation sequence.
+A generic CPU label cannot confirm device-specific kernel support. Do not
+flash the archive as a ROM or assume it is a compatible Magisk module.
+
+See README.md at the top of the repository for the guide and compatibility notes.

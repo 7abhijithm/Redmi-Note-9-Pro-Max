@@ -1,0 +1,178 @@
+[2026-12-25 22:39:28:703:703597  eb339658]:MiFlash 2022.5.7.0
+[2026-12-25 22:39:28:703:703597  eb339658]:vboytest index:1
+[2026-12-25 22:39:28:703:703597  eb339658]:Thread id:33 Thread name:
+[2026-12-25 22:39:28:705:705076  eb339658]:image path:C:\Users\7abhi\Downloads\redmi
+[2026-12-25 22:39:28:705:705076  eb339658]:env android path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Google\Android"
+[2026-12-25 22:39:28:705:705076  eb339658]:script :C:\Users\7abhi\Downloads\redmi\flash_all.bat
+[2026-12-25 22:39:28:721:721190  eb339658]:Physical Memory Usage:4759552 Byte
+[2026-12-25 22:39:28:723:723191  eb339658]:start process id 46704 name cmd
+[2026-12-25 22:39:28:764:764223  eb339658]:info1:product: excalibur
+[2026-12-25 22:39:28:788:788964  eb339658]:info1:product: excalibur
+[2026-12-25 22:39:28:912:912646  eb339658]:info2:Erasing 'boot'                                     OKAY [  0.044s]
+[2026-12-25 22:39:28:912:912646  eb339658]:info2:Finished. Total time: 0.048s
+[2026-12-25 22:39:28:953:953295  eb339658]:info2:Sending 'crclist' (0 KB)                           OKAY [  0.011s]
+[2026-12-25 22:39:28:956:956475  eb339658]:info2:Writing 'crclist'                                  OKAY [  0.003s]
+[2026-12-25 22:39:28:957:957470  eb339658]:info2:Finished. Total time: 0.021s
+[2026-12-25 22:39:28:993:993472  eb339658]:info2:Sending 'sparsecrclist' (0 KB)                     OKAY [  0.008s]
+[2026-12-25 22:39:28:993:993472  eb339658]:info2:Writing 'sparsecrclist'                            OKAY [  0.000s]
+[2026-12-25 22:39:28:993:993472  eb339658]:info2:Finished. Total time: 0.015s
+[2026-12-25 22:39:29:123:123479  eb339658]:info2:Sending 'xbl' (3576 KB)                            OKAY [  0.101s]
+[2026-12-25 22:39:29:239:239146  eb339658]:info2:Writing 'xbl'                                      OKAY [  0.116s]
+[2026-12-25 22:39:29:239:239146  eb339658]:info2:Finished. Total time: 0.223s
+[2026-12-25 22:39:29:373:373026  eb339658]:info2:Sending 'xblbak' (3576 KB)                         OKAY [  0.104s]
+[2026-12-25 22:39:29:490:490118  eb339658]:info2:Writing 'xblbak'                                   OKAY [  0.116s]
+[2026-12-25 22:39:29:490:490118  eb339658]:info2:Finished. Total time: 0.226s
+[2026-12-25 22:39:29:533:533168  eb339658]:info2:Sending 'xbl_config' (70 KB)                       OKAY [  0.011s]
+[2026-12-25 22:39:29:541:541169  eb339658]:info2:Writing 'xbl_config'                               OKAY [  0.008s]
+[2026-12-25 22:39:29:542:542169  eb339658]:info2:Finished. Total time: 0.026s
+[2026-12-25 22:39:29:583:583684  eb339658]:info2:Sending 'xbl_configbak' (70 KB)                    OKAY [  0.010s]
+[2026-12-25 22:39:29:591:591689  eb339658]:info2:Writing 'xbl_configbak'                            OKAY [  0.008s]
+[2026-12-25 22:39:29:591:591689  eb339658]:info2:Finished. Total time: 0.025s
+[2026-12-25 22:39:29:633:633166  eb339658]:info2:Sending 'imagefv' (20 KB)                          OKAY [  0.010s]
+[2026-12-25 22:39:29:635:635177  eb339658]:info2:Writing 'imagefv'                                  OKAY [  0.002s]
+[2026-12-25 22:39:29:635:635177  eb339658]:info2:Finished. Total time: 0.019s
+[2026-12-25 22:39:29:673:673722  eb339658]:info2:Sending 'imagefvbak' (20 KB)                       OKAY [  0.003s]
+[2026-12-25 22:39:29:674:674715  eb339658]:info2:Writing 'imagefvbak'                               OKAY [  0.001s]
+[2026-12-25 22:39:29:675:675724  eb339658]:info2:Finished. Total time: 0.011s
+[2026-12-25 22:39:29:733:733217  eb339658]:info2:Sending 'aop' (159 KB)                             OKAY [  0.015s]
+[2026-12-25 22:39:29:735:735222  eb339658]:info2:Writing 'aop'                                      OKAY [  0.002s]
+[2026-12-25 22:39:29:736:736525  eb339658]:info2:Finished. Total time: 0.035s
+[2026-12-25 22:39:29:773:773048  eb339658]:info2:Sending 'aopbak' (159 KB)                          OKAY [  0.006s]
+[2026-12-25 22:39:29:776:776044  eb339658]:info2:Writing 'aopbak'                                   OKAY [  0.003s]
+[2026-12-25 22:39:29:776:776044  eb339658]:info2:Finished. Total time: 0.016s
+[2026-12-25 22:39:29:813:813443  eb339658]:info2:Sending 'uefisecapp' (123 KB)                      OKAY [  0.007s]
+[2026-12-25 22:39:29:818:818443  eb339658]:info2:Writing 'uefisecapp'                               OKAY [  0.005s]
+[2026-12-25 22:39:29:818:818443  eb339658]:info2:Finished. Total time: 0.019s
+[2026-12-25 22:39:29:863:863596  eb339658]:info2:Sending 'uefisecappbak' (123 KB)                   OKAY [  0.012s]
+[2026-12-25 22:39:29:868:868557  eb339658]:info2:Writing 'uefisecappbak'                            OKAY [  0.005s]
+[2026-12-25 22:39:29:869:869469  eb339658]:info2:Finished. Total time: 0.025s
+[2026-12-25 22:39:29:913:913834  eb339658]:info2:Sending 'qupfw' (52 KB)                            OKAY [  0.011s]
+[2026-12-25 22:39:29:918:918828  eb339658]:info2:Writing 'qupfw'                                    OKAY [  0.003s]
+[2026-12-25 22:39:29:918:918828  eb339658]:info2:Finished. Total time: 0.021s
+[2026-12-25 22:39:29:953:953357  eb339658]:info2:Sending 'qupfwbak' (52 KB)                         OKAY [  0.007s]
+[2026-12-25 22:39:29:957:957361  eb339658]:info2:Writing 'qupfwbak'                                 OKAY [  0.003s]
+[2026-12-25 22:39:29:957:957361  eb339658]:info2:Finished. Total time: 0.019s
+[2026-12-25 22:39:29:993:993357  eb339658]:info2:Sending 'metadata' (44 KB)                         OKAY [  0.005s]
+[2026-12-25 22:39:29:997:997365  eb339658]:info2:Writing 'metadata'                                 OKAY [  0.004s]
+[2026-12-25 22:39:29:997:997365  eb339658]:info2:Finished. Total time: 0.017s
+[2026-12-25 22:39:30:113:113209  eb339658]:info2:Sending 'tz' (2943 KB)                             OKAY [  0.084s]
+[2026-12-25 22:39:30:135:135472  eb339658]:info2:Writing 'tz'                                       OKAY [  0.022s]
+[2026-12-25 22:39:30:136:136469  eb339658]:info2:Finished. Total time: 0.113s
+[2026-12-25 22:39:30:253:253989  eb339658]:info2:Sending 'tzbak' (2943 KB)                          OKAY [  0.087s]
+[2026-12-25 22:39:30:270:270994  eb339658]:info2:Writing 'tzbak'                                    OKAY [  0.017s]
+[2026-12-25 22:39:30:271:271988  eb339658]:info2:Finished. Total time: 0.112s
+[2026-12-25 22:39:30:323:323987  eb339658]:info2:Sending 'hyp' (390 KB)                             OKAY [  0.016s]
+[2026-12-25 22:39:30:338:338011  eb339658]:info2:Writing 'hyp'                                      OKAY [  0.015s]
+[2026-12-25 22:39:30:338:338011  eb339658]:info2:Finished. Total time: 0.043s
+[2026-12-25 22:39:30:383:383758  eb339658]:info2:Sending 'hypbak' (390 KB)                          OKAY [  0.016s]
+[2026-12-25 22:39:30:398:398120  eb339658]:info2:Writing 'hypbak'                                   OKAY [  0.014s]
+[2026-12-25 22:39:30:398:398120  eb339658]:info2:Finished. Total time: 0.037s
+[2026-12-25 22:39:30:443:443117  eb339658]:info2:Sending 'keymaster' (232 KB)                       OKAY [  0.012s]
+[2026-12-25 22:39:30:452:452661  eb339658]:info2:Writing 'keymaster'                                OKAY [  0.010s]
+[2026-12-25 22:39:30:452:452661  eb339658]:info2:Finished. Total time: 0.030s
+[2026-12-25 22:39:30:493:493570  eb339658]:info2:Sending 'keymasterbak' (232 KB)                    OKAY [  0.011s]
+[2026-12-25 22:39:30:502:502578  eb339658]:info2:Writing 'keymasterbak'                             OKAY [  0.009s]
+[2026-12-25 22:39:30:502:502578  eb339658]:info2:Finished. Total time: 0.028s
+[2026-12-25 22:39:30:553:553214  eb339658]:info2:Sending 'cmnlib' (389 KB)                          OKAY [  0.020s]
+[2026-12-25 22:39:30:568:568206  eb339658]:info2:Writing 'cmnlib'                                   OKAY [  0.014s]
+[2026-12-25 22:39:30:568:568206  eb339658]:info2:Finished. Total time: 0.041s
+[2026-12-25 22:39:30:613:613213  eb339658]:info2:Sending 'cmnlibbak' (389 KB)                       OKAY [  0.012s]
+[2026-12-25 22:39:30:628:628207  eb339658]:info2:Writing 'cmnlibbak'                                OKAY [  0.014s]
+[2026-12-25 22:39:30:628:628207  eb339658]:info2:Finished. Total time: 0.034s
+[2026-12-25 22:39:30:673:673724  eb339658]:info2:Sending 'cmnlib64' (507 KB)                        OKAY [  0.016s]
+[2026-12-25 22:39:30:691:691728  eb339658]:info2:Writing 'cmnlib64'                                 OKAY [  0.018s]
+[2026-12-25 22:39:30:691:691728  eb339658]:info2:Finished. Total time: 0.041s
+[2026-12-25 22:39:30:744:744018  eb339658]:info2:Sending 'cmnlib64bak' (507 KB)                     OKAY [  0.017s]
+[2026-12-25 22:39:30:761:761544  eb339658]:info2:Writing 'cmnlib64bak'                              OKAY [  0.018s]
+[2026-12-25 22:39:30:762:762543  eb339658]:info2:Finished. Total time: 0.043s
+[2026-12-25 22:39:34:262:262677  eb339658]:info2:Sending 'modem' (130972 KB)                        OKAY [  3.468s]
+[2026-12-25 22:39:38:476:476710  eb339658]:info2:Writing 'modem'                                    OKAY [  4.213s]
+[2026-12-25 22:39:38:477:477757  eb339658]:info2:Finished. Total time: 7.688s
+[2026-12-25 22:39:39:394:394990  eb339658]:info2:Sending 'dsp' (32768 KB)                           OKAY [  0.878s]
+[2026-12-25 22:39:40:452:452176  eb339658]:info2:Writing 'dsp'                                      OKAY [  1.056s]
+[2026-12-25 22:39:40:452:452176  eb339658]:info2:Finished. Total time: 1.949s
+[2026-12-25 22:39:41:367:367396  eb339658]:info2:Sending 'dspbak' (32768 KB)                        OKAY [  0.878s]
+[2026-12-25 22:39:42:432:432617  eb339658]:info2:Writing 'dspbak'                                   OKAY [  1.065s]
+[2026-12-25 22:39:42:433:433624  eb339658]:info2:Finished. Total time: 1.952s
+[2026-12-25 22:39:42:505:505585  eb339658]:info2:Sending 'bluetooth' (940 KB)                       OKAY [  0.033s]
+[2026-12-25 22:39:42:536:536207  eb339658]:info2:Writing 'bluetooth'                                OKAY [  0.031s]
+[2026-12-25 22:39:42:536:536207  eb339658]:info2:Finished. Total time: 0.072s
+[2026-12-25 22:39:42:595:595146  eb339658]:info2:Sending 'bluetoothbak' (940 KB)                    OKAY [  0.027s]
+[2026-12-25 22:39:42:626:626438  eb339658]:info2:Writing 'bluetoothbak'                             OKAY [  0.030s]
+[2026-12-25 22:39:42:626:626438  eb339658]:info2:Finished. Total time: 0.066s
+[2026-12-25 22:39:42:664:664918  eb339658]:info2:Sending 'storsec' (20 KB)                          OKAY [  0.007s]
+[2026-12-25 22:39:42:666:666975  eb339658]:info2:Writing 'storsec'                                  OKAY [  0.002s]
+[2026-12-25 22:39:42:666:666975  eb339658]:info2:Finished. Total time: 0.016s
+[2026-12-25 22:39:42:705:705007  eb339658]:info2:Sending 'devcfg' (42 KB)                           OKAY [  0.004s]
+[2026-12-25 22:39:42:708:708244  eb339658]:info2:Writing 'devcfg'                                   OKAY [  0.003s]
+[2026-12-25 22:39:42:708:708244  eb339658]:info2:Finished. Total time: 0.015s
+[2026-12-25 22:39:42:744:744975  eb339658]:info2:Sending 'devcfgbak' (42 KB)                        OKAY [  0.003s]
+[2026-12-25 22:39:42:786:786542  eb339658]:info2:Writing 'devcfgbak'                                OKAY [  0.042s]
+[2026-12-25 22:39:42:786:786542  eb339658]:info2:Finished. Total time: 0.052s
+[2026-12-25 22:39:42:835:835331  eb339658]:info2:Sending 'abl' (204 KB)                             OKAY [  0.014s]
+[2026-12-25 22:39:42:843:843332  eb339658]:info2:Writing 'abl'                                      OKAY [  0.008s]
+[2026-12-25 22:39:42:844:844335  eb339658]:info2:Finished. Total time: 0.029s
+[2026-12-25 22:39:42:885:885389  eb339658]:info2:Sending 'ablbak' (204 KB)                          OKAY [  0.010s]
+[2026-12-25 22:39:42:893:893389  eb339658]:info2:Writing 'ablbak'                                   OKAY [  0.007s]
+[2026-12-25 22:39:42:894:894401  eb339658]:info2:Finished. Total time: 0.024s
+[2026-12-25 22:39:43:145:145548  eb339658]:info2:Sending 'dtbo' (8192 KB)                           OKAY [  0.221s]
+[2026-12-25 22:39:43:407:407684  eb339658]:info2:Writing 'dtbo'                                     OKAY [  0.263s]
+[2026-12-25 22:39:43:407:407684  eb339658]:info2:Finished. Total time: 0.491s
+[2026-12-25 22:39:43:445:445139  eb339658]:info2:Sending 'vbmeta' (4 KB)                            OKAY [  0.008s]
+[2026-12-25 22:39:43:446:446136  eb339658]:info2:Writing 'vbmeta'                                   OKAY [  0.001s]
+[2026-12-25 22:39:43:447:447139  eb339658]:info2:Finished. Total time: 0.016s
+[2026-12-25 22:39:43:484:484745  eb339658]:info2:Sending 'vbmetabak' (4 KB)                         OKAY [  0.009s]
+[2026-12-25 22:39:43:485:485747  eb339658]:info2:Writing 'vbmetabak'                                OKAY [  0.001s]
+[2026-12-25 22:39:43:486:486747  eb339658]:info2:Finished. Total time: 0.017s
+[2026-12-25 22:39:46:982:982181  eb339658]:info2:Sending 'boot' (131072 KB)                         OKAY [  3.467s]
+[2026-12-25 22:39:51:189:189204  eb339658]:info2:Writing 'boot'                                     OKAY [  4.207s]
+[2026-12-25 22:39:51:190:190711  eb339658]:info2:Finished. Total time: 7.680s
+[2026-12-25 22:39:54:694:694505  eb339658]:info2:Sending 'recovery' (131072 KB)                     OKAY [  3.474s]
+[2026-12-25 22:39:58:901:901061  eb339658]:info2:Writing 'recovery'                                 OKAY [  4.207s]
+[2026-12-25 22:39:58:902:902062  eb339658]:info2:Finished. Total time: 7.686s
+[2026-12-25 22:40:28:921:921702  eb339658]:info2:Sending sparse 'super' 1/8 (721116 KB)             OKAY [ 19.348s]
+[2026-12-25 22:40:28:921:921702  eb339658]:info2:Writing 'super'                                    OKAY [  0.000s]
+[2026-12-25 22:40:57:605:605718  eb339658]:info2:Sending sparse 'super' 2/8 (769880 KB)             OKAY [ 28.684s]
+[2026-12-25 22:40:57:606:606743  eb339658]:info2:Writing 'super'                                    OKAY [  0.000s]
+[2026-12-25 22:41:29:239:239968  eb339658]:info2:Sending sparse 'super' 3/8 (758716 KB)             OKAY [ 31.633s]
+[2026-12-25 22:41:29:239:239968  eb339658]:info2:Writing 'super'                                    OKAY [  0.000s]
+[2026-12-25 22:41:58:483:483916  eb339658]:info2:Sending sparse 'super' 4/8 (786304 KB)             OKAY [ 29.243s]
+[2026-12-25 22:41:58:483:483916  eb339658]:info2:Writing 'super'                                    OKAY [  0.001s]
+[2026-12-25 22:42:30:998:998187  eb339658]:info2:Sending sparse 'super' 5/8 (720900 KB)             OKAY [ 32.513s]
+[2026-12-25 22:42:30:999:999186  eb339658]:info2:Writing 'super'                                    OKAY [  0.001s]
+[2026-12-25 22:42:59:892:892309  eb339658]:info2:Sending sparse 'super' 6/8 (768988 KB)             OKAY [ 28.892s]
+[2026-12-25 22:42:59:892:892309  eb339658]:info2:Writing 'super'                                    OKAY [  0.001s]
+[2026-12-25 22:43:31:075:075889  eb339658]:info2:Sending sparse 'super' 7/8 (773204 KB)             OKAY [ 31.184s]
+[2026-12-25 22:43:31:076:076942  eb339658]:info2:Writing 'super'                                    OKAY [  0.000s]
+[2026-12-25 22:44:01:359:359524  eb339658]:info2:Sending sparse 'super' 8/8 (272284 KB)             OKAY [ 30.284s]
+[2026-12-25 22:44:01:360:360516  eb339658]:info2:Writing 'super'                                    OKAY [  0.000s]
+[2026-12-25 22:44:01:360:360516  eb339658]:info2:Finished. Total time: 242.432s
+[2026-12-25 22:44:30:117:117382  eb339658]:info2:Sending 'userdata' (616152 KB)                     OKAY [ 16.583s]
+[2026-12-25 22:44:30:117:117382  eb339658]:info2:Writing 'userdata'                                 OKAY [  0.000s]
+[2026-12-25 22:44:30:118:118371  eb339658]:info2:Finished. Total time: 28.645s
+[2026-12-25 22:44:56:587:587792  eb339658]:info2:Sending 'vbmeta_system' (4 KB)                     OKAY [  0.002s]
+[2026-12-25 22:44:56:588:588793  eb339658]:info2:Writing 'vbmeta_system'                            OKAY [  0.001s]
+[2026-12-25 22:44:56:588:588793  eb339658]:info2:Finished. Total time: 26.364s
+[2026-12-25 22:44:56:627:627380  eb339658]:info2:Sending 'vbmeta_systembak' (4 KB)                  OKAY [  0.004s]
+[2026-12-25 22:44:56:628:628430  eb339658]:info2:Writing 'vbmeta_systembak'                         OKAY [  0.001s]
+[2026-12-25 22:44:56:628:628430  eb339658]:info2:Finished. Total time: 0.012s
+[2026-12-25 22:45:02:291:291498  eb339658]:info2:Sending 'cust' (204616 KB)                         OKAY [  5.499s]
+[2026-12-25 22:45:07:600:600427  eb339658]:info2:Writing 'cust'                                     OKAY [  5.310s]
+[2026-12-25 22:45:07:600:600427  eb339658]:info2:Finished. Total time: 10.947s
+[2026-12-25 22:45:16:320:320839  eb339658]:info2:Sending 'ffu' (7168 KB)                            OKAY [  0.192s]
+[2026-12-25 22:45:16:365:365541  eb339658]:info2:Writing 'ffu'                                      OKAY [  0.044s]
+[2026-12-25 22:45:16:366:366045  eb339658]:info2:Finished. Total time: 8.655s
+[2026-12-25 22:45:16:410:410234  eb339658]:info2:Sending 'cache' (56 KB)                            OKAY [  0.010s]
+[2026-12-25 22:45:16:415:415235  eb339658]:info2:Writing 'cache'                                    OKAY [  0.004s]
+[2026-12-25 22:45:16:415:415235  eb339658]:info2:Finished. Total time: 0.024s
+[2026-12-25 22:45:16:451:451599  eb339658]:info2:Erasing 'misc'                                     OKAY [  0.002s]
+[2026-12-25 22:45:16:451:451599  eb339658]:info2:Finished. Total time: 0.012s
+[2026-12-25 22:45:16:486:486672  eb339658]:info2:Erasing 'apdp'                                     OKAY [  0.002s]
+[2026-12-25 22:45:16:486:486672  eb339658]:info2:Finished. Total time: 0.006s
+[2026-12-25 22:45:16:510:510619  eb339658]:info2:Rebooting                                          OKAY [  0.000s]
+[2026-12-25 22:45:16:510:510619  eb339658]:info2:Finished. Total time: 0.000s
+[2026-12-25 22:45:16:515:515591  eb339658]:begin FlashDone
+[2026-12-25 22:45:16:516:516591  eb339658]:errMsg is null
+[2026-12-25 22:45:16:516:516591  eb339658]:begin checkPoint
+[2026-12-25 22:45:16:516:516591  eb339658]:error:Not catch checkpoint (\$fastboot -s .* lock),flash is not done
+[2026-12-25 22:45:16:516:516591  eb339658]:process exit.

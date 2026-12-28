@@ -1,0 +1,28 @@
+ROOT | MAGISK ON STOCK MIUI
+===========================
+
+Save in  Root\
+Reference date  28 December 2026
+
+Download the official app APK from the release assets. Keep the versioned
+original. For the commands, put a verified copy at Root\Magisk.apk.
+
+Magisk releases
+https://github.com/topjohnwu/Magisk/releases/latest
+
+Official patching instructions
+https://topjohnwu.github.io/Magisk/install.html
+
+Stock Fastboot ROM for the original image
+https://xmfirmwareupdater.com/miui/excalibur/stable/V14.0.2.0.SJXINXM/
+
+Optional Root Checker by joeykrim on Google Play
+https://play.google.com/store/apps/details?id=com.joeykrim.rootcheck
+
+Only Magisk.apk is needed here. No Magisk.zip or Root_Checker.apk is required.
+OG_boot.img and magisk_patched.img are private historical copies. Never download
+a shared patch or reuse an old one. Patch this phone's own matching boot image.
+Work\MIUI\boot.img is the untouched original. Work\MIUI\patched.img is the
+new patch. Keep both away from GitHub and separate from other ROMs.
+
+See README.md at the top of the repository for the guide and compatibility notes.

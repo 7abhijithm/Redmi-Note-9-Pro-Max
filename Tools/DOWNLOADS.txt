@@ -1,0 +1,61 @@
+WINDOWS | PLATFORM TOOLS, MI UNLOCK AND DRIVERS
+===============================================
+
+Save in  Tools\
+Reference date  28 December 2026
+
+Extract archives into separate folders under Tools. Do not mix executables
+from different releases. Use the current Google tools in Command Prompt.
+
+Android SDK Platform Tools for Windows
+https://dl.google.com/android/repository/platform-tools-latest-windows.zip
+
+Release notes and alternate downloads
+https://developer.android.com/tools/releases/platform-tools
+
+ADB help
+https://developer.android.com/tools/adb
+
+Xiaomi Mi Unlock download page
+https://en.miui.com/unlock/download_en.html
+
+Xiaomi download matching the older local folder
+miflash_unlock-en-6.5.224.28.zip
+https://miuirom.xiaomi.com/rom/u1106245679/6.5.224.28/miflash_unlock-en-6.5.224.28.zip
+
+Xiaomi alternative linked by the LineageOS device guide
+miflash_unlock_en_7.6.727.43.zip
+https://miuirom.xiaomi.com/rom/u1106245679/7.6.727.43/miflash_unlock_en_7.6.727.43.zip
+
+Xiaomi unlock FAQ
+https://www.mi.com/global/support/faq/details/KA-07238/
+
+Windows OEM USB drivers, find Xiaomi
+https://developer.android.com/studio/run/oem-usb
+
+Google USB driver reference for the legacy usb_driver folder
+https://developer.android.com/studio/run/win-usb
+
+7-Zip for the TGZ and TAR
+https://www.7-zip.org/
+
+Optional Mi Flash, Xiaomi Community under Fastboot Update
+https://new.c.mi.com/global/miuidownload/detail/guide/global/miuidownload/
+
+Fastboot restoration notes
+https://xmfirmwareupdater.com/faq/
+
+Expected after extraction
+  Tools\platform-tools\adb.exe
+  Tools\platform-tools\fastboot.exe
+  Tools\<one Mi Unlock folder>\miflash_unlock.exe
+
+Mi Unlock handles bootloader unlocking. Mi Flash handles full stock restoration.
+The older MiFlash20220507 package is optional. No verified original source for
+that exact utility build is claimed. Use Xiaomi's distribution.
+Use the Xiaomi driver supplied with Mi Unlock for Fastboot detection issues.
+Minimal ADB Fastboot v1.4.3.exe and Qualcomm USB Driver v1.0.exe are legacy files.
+Neither is needed here. Do not install drivers from unverified mirrors.
+See CONTENTS.txt for archived component names. Download complete packages only.
+
+See README.md at the top of the repository for the guide and compatibility notes.

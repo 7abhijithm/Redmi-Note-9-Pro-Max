@@ -1,0 +1,48 @@
+PIXELOS 17.2 | ANDROID 17 | 25 DECEMBER 2026
+============================================
+
+Save in  Custom ROMs\pixelos\
+Reference date  28 December 2026
+
+Use the pair dated 20261225 at 13:08. This build includes Google apps.
+The optional boot image is not the recovery image.
+
+Device page
+https://pixelos.net/download/miatoll
+
+Maintainer instructions for miatoll
+https://github.com/PixelOS-AOSP/official_devices/blob/seventeen/API/instructions/miatoll.md
+
+1. ROM, keep zipped
+PixelOS_miatoll-17.2-20261225-1308.zip
+https://sourceforge.net/projects/pixelos-releases/files/seventeen/miatoll/PixelOS_miatoll-17.2-20261225-1308.zip/download
+SHA256  e853f888d404461f62595da5563db2ae3b628c714b543e80c9209878182200c5
+Source  https://github.com/PixelOS-AOSP/official_devices/blob/seventeen/API/updater/miatoll.json
+
+2. Matching PixelOS recovery
+recovery-miatoll_20261225_1308.img
+https://sourceforge.net/projects/pixelos-releases/files/seventeen/miatoll/recovery/recovery-miatoll_20261225_1308.img/download
+SHA256  78379536c9a7bad7bdb3d178700d48686cd0fa3c898da27fe72c82a4ef363664
+Source  https://github.com/PixelOS-AOSP/official_devices/blob/seventeen/API/updater/miatoll.json
+
+Optional original boot image for this exact build only
+boot-miatoll_20261225_1308.img
+https://sourceforge.net/projects/pixelos-releases/files/seventeen/miatoll/recovery/boot-miatoll_20261225_1308.img/download
+SHA256  a647ece6becf602d22d2af2b6f3c6c77923bc621160f54433bf68471c349e4ac
+Source  https://github.com/PixelOS-AOSP/official_devices/blob/seventeen/API/updater/miatoll.json
+
+Android 17 ROM archive
+https://sourceforge.net/projects/pixelos-releases/files/seventeen/miatoll/
+
+Android 17 image archive
+https://sourceforge.net/projects/pixelos-releases/files/seventeen/miatoll/recovery/
+
+Check firmware for the actual phone, excalibur
+https://xmfirmwareupdater.com/firmware/excalibur/
+
+Use the matching Android 17 files above even if an older link in the
+installation notes points to an earlier Android release. Verify the current
+build instructions. Do not use the May 2026 PixelOS 16.2 recovery here.
+For a clean install, the maintainer puts Format Data after the ROM sideload.
+
+See README.md at the top of the repository for the guide and compatibility notes.

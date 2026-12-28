@@ -1,0 +1,38 @@
+LINEAGEOS 22.2 | ANDROID 15 | MIATOLL VARIANT 5
+===============================================
+
+Save in  Custom ROMs\lineage-22.2\
+Reference date  28 December 2026
+
+Read the variant 5 guide. It specifies M2003J6B1I and the Indian firmware
+V14.0.2.0.SJXINXM. Verify the phone before formatting anything.
+
+Device and supported model
+https://wiki.lineageos.org/devices/miatoll/variant5/
+
+LineageOS device guide
+https://wiki.lineageos.org/devices/miatoll/install/variant5/
+
+Same guide on the project GitHub Pages site
+https://lineageos.github.io/lineage_wiki/devices/miatoll/install/variant5/
+
+Select both files under the same build date
+https://download.lineageos.org/devices/miatoll/builds
+
+Google apps guidance
+https://lineageos.github.io/lineage_wiki/gapps/
+
+Optional MindTheGapps 15 ARM64, download the phone ZIP in Assets
+https://github.com/MindTheGapps/15.0.0-arm64/releases/latest
+
+Required in this folder
+  lineage-22.2-20261228-nightly-miatoll-signed.zip
+  recovery.img
+
+Use the checksum for each file on the live build page. Nightlies rotate. If the
+28 December build has expired, choose a listed 22.2 pair and update the command.
+Keep the pair together. Do not mix recovery images or use another branch's guide.
+For Google apps keep a verified ZIP copy at Custom ROMs\Gapps\lineage-15-arm64.zip.
+Use it before first system boot. Skip that step for a Google-free install.
+
+See README.md at the top of the repository for the guide and compatibility notes.

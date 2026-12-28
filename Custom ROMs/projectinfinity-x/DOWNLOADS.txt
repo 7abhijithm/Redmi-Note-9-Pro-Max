@@ -1,0 +1,48 @@
+PROJECT INFINITY X 4.3 | ANDROID 17 | MIATOLL
+=============================================
+
+Save in  Custom ROMs\projectinfinity-x\
+Reference date  28 December 2026
+
+Choose ONE of the two ROMs dated 19.12.2026. Keep it zipped. Both are full
+ROMs. MD5 detects copying errors and cannot prove a file's origin.
+
+Device page and Flash Guide
+https://projectinfinity-x.com/downloads/miatoll
+
+Maintainer clean installation order
+https://github.com/ProjectInfinity-X/official_devices/blob/17/flashguide/miatoll.txt
+
+Project support contact listing
+https://github.com/ProjectInfinity-X/official_devices/blob/17/devices/miatoll.json
+
+Device support group listed by the project
+https://t.me/romsbysreechat
+
+Choice A | Google apps included
+Project_Infinity-X-4.3-miatoll-19.12.2026-GAPPS-OFFICIAL.zip
+https://sourceforge.net/projects/infinity-x/files/miatoll/17/gapps/Project_Infinity-X-4.3-miatoll-19.12.2026-GAPPS-OFFICIAL.zip/download
+MD5  242040bc4cb54f40a547ac00d19677f3
+Source  https://github.com/ProjectInfinity-X/official_devices/blob/17/gapps/miatoll.json
+
+Choice B | Vanilla
+Project_Infinity-X-4.3-miatoll-19.12.2026-VANILLA-OFFICIAL.zip
+https://sourceforge.net/projects/infinity-x/files/miatoll/17/vanilla/Project_Infinity-X-4.3-miatoll-19.12.2026-VANILLA-OFFICIAL.zip/download
+MD5  a543c32fb3152ae78285adaf55a0b182
+Source  https://github.com/ProjectInfinity-X/official_devices/blob/17/vanilla/miatoll.json
+
+Other releases
+https://sourceforge.net/projects/infinity-x/files/miatoll/17/
+
+Optional Google apps catalogue for Vanilla only
+https://nikgapps.com/downloads
+
+OrangeFox device release notes for checking compatibility
+https://orangefox.download/device/miatoll
+
+The maintainer instructions do not name a recovery build. Confirm the exact
+Android 17 recovery and encryption support with the maintainer before wiping.
+OrangeFox R12.0 stable FBEv2 only lists Android 13 through 16. Do not assume
+the old recovery.img is compatible. No separate GApps for the GAPPS edition.
+
+See README.md at the top of the repository for the guide and compatibility notes.

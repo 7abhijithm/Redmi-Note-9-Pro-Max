@@ -1,0 +1,26 @@
+ORANGEFOX | RECOVERY COMPATIBILITY
+==================================
+
+Save in  Custom ROMs\OrangeFox-recovery\
+Reference date  28 December 2026
+
+This folder is for a recovery, not a ROM. Keep each complete ZIP intact.
+An existing 128 MiB recovery.img alone cannot establish the version.
+
+Redmi Note 9 Pro Max in the miatoll family
+https://orangefox.download/device/miatoll
+
+Official installation requirements
+https://wiki.orangefox.tech/guides/installing_orangefox
+
+Infinity-X device guide
+https://github.com/ProjectInfinity-X/official_devices/blob/17/flashguide/miatoll.txt
+
+R12.0 stable FBEv2 lists Android 13 to 16. Its release notes exclude MIUI,
+HyperOS ports, FBEv1 and Android 12 or earlier. Android 17 is not listed.
+Do not select this release by default for any route in the README.
+Only use an explicitly supported recovery. When a compatible ROM calls for
+OrangeFox, follow the release notes for installing its full ZIP in recovery.
+Never flash a ZIP to a Fastboot partition or use an unidentified image.
+
+See README.md at the top of the repository for the guide and compatibility notes.

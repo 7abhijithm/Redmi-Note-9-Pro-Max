@@ -1,0 +1,36 @@
+GOOGLE APPS | CHOOSE ONE COMPATIBLE PACKAGE
+===========================================
+
+Save in  Custom ROMs\Gapps\
+Reference date  28 December 2026
+
+Redmi Note 9 Pro Max uses ARM64. Match the custom ROM's Android version.
+Keep the downloaded ZIP intact. Skip this folder for a Google-free build.
+
+LineageOS 22.2 | Android 15 ARM64, select the phone ZIP under Assets
+https://github.com/MindTheGapps/15.0.0-arm64/releases/latest
+
+LineageOS package table
+https://lineageos.github.io/lineage_wiki/gapps/
+
+crDroid 13 | Android 17 ARM64, standard package used in README
+NikGapps-crdroid-official-arm64-17-20261126.zip
+https://sourceforge.net/projects/crdroid/files/gapps/NikGapps-crdroid-official-arm64-17-20261126.zip/download
+
+crDroid 13 | Full alternative, only if supported and there is space
+NikGapps-crdroid-full-official-arm64-17-20261126.zip
+https://sourceforge.net/projects/crdroid/files/gapps/NikGapps-crdroid-full-official-arm64-17-20261126.zip/download
+
+Other crDroid packages
+https://sourceforge.net/projects/crdroid/files/gapps/
+
+NikGApps catalogue for supported Vanilla builds
+https://nikgapps.com/downloads
+
+For LineageOS create a copy named lineage-15-arm64.zip in this folder.
+Keep the original filename for the standard crDroid package.
+PixelOS and Infinity-X GAPPS already include Google apps. Never add another set.
+For Infinity-X Vanilla use only a package the maintainer confirms for Android 17.
+Do not rely on Gapps-basic.zip or Gapps-full.zip without their release details.
+
+See README.md at the top of the repository for the guide and compatibility notes.

@@ -1,0 +1,31 @@
+MIUI 14 INDIA | REDMI NOTE 9 PRO MAX
+====================================
+
+Save in  Stock ROMs\
+Reference date  28 December 2026
+
+Model M2003J6B1I. Xiaomi product excalibur. Android 12.
+Choose the FASTBOOT TGZ only for the stock workflow. Keep the download here.
+Check the installed build before extracting boot.img for Magisk.
+
+1. Select the device and build
+https://xmfirmwareupdater.com/miui/excalibur/
+
+2. India stable V14.0.2.0.SJXINXM, choose Download fastboot
+https://xmfirmwareupdater.com/miui/excalibur/stable/V14.0.2.0.SJXINXM/
+
+3. Xiaomi CDN for this exact TGZ
+excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5.tgz
+https://bigota.d.miui.com/V14.0.2.0.SJXINXM/excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5.tgz
+MD5  b0c86ab0b581f32adcf491043d8f311c
+Source  https://xmfirmwareupdater.com/miui/excalibur/stable/V14.0.2.0.SJXINXM/
+
+Alternate listing, Fastboot section
+https://mirom.ezbox.idv.tw/en/phone/Excalibur/
+
+MD5 checks transfer errors only. Use a trusted Xiaomi source.
+For root, open the TGZ and its TAR in 7-Zip. Extract images\boot.img into
+Work\MIUI\ for the matching build. Never sideload this TGZ or its TAR.
+Downloading a file does not change the installed firmware.
+
+See README.md at the top of the repository for the guide and compatibility notes.

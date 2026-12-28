@@ -1,0 +1,39 @@
+CRDROID 13.2 | ANDROID 17 | 24 DECEMBER 2026
+============================================
+
+Save in  Custom ROMs\crDroid\
+Reference date  28 December 2026
+
+Keep the original date in each filename. Select miatoll. Ignore any site-wide
+download banner for another phone. This folder needs the following matching pair.
+
+Device page
+https://crdroid.net/miatoll/13
+
+Installation instructions
+https://crdroid.net/miatoll/13/install
+
+1. ROM, leave this zipped
+crDroidAndroid-17.0-20261224-miatoll-v13.2.zip
+https://sourceforge.net/projects/crdroid/files/miatoll/13.x/crDroidAndroid-17.0-20261224-miatoll-v13.2.zip/download
+SHA256  f516c8388e5dbb1f844fc546690c22604096d37776190ad52009d9c4a675eefe
+Source  https://github.com/crdroidandroid/android_vendor_crDroidOTA/blob/17.0/miatoll.json
+
+2. crDroid recovery image
+20261224-recovery.img
+https://sourceforge.net/projects/crdroid/files/miatoll/13.x/recovery/20261224-recovery.img/download
+
+Other releases
+https://sourceforge.net/projects/crdroid/files/miatoll/13.x/
+
+Other recovery dates
+https://sourceforge.net/projects/crdroid/files/miatoll/13.x/recovery/
+
+Optional Google apps, choose one Android 17 ARM64 package
+https://sourceforge.net/projects/crdroid/files/gapps/
+
+Keep Google apps in Custom ROMs\Gapps. The README uses the standard package.
+The former crdroid.zip and undated recovery.img cannot be identified by name.
+Do not reuse them without matching them to the exact published release.
+
+See README.md at the top of the repository for the guide and compatibility notes.

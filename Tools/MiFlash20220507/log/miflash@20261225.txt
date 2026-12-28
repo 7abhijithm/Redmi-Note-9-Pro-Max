@@ -1,0 +1,70 @@
+[2026-12-25 22:38:11:709:709307]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 22:38:11:762:762314]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 22:38:12:005:005381]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 22:38:12:069:069064]:add device eb339658 index 1
+[2026-12-25 22:38:15:677:677533]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 22:38:15:726:726568]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 22:38:15:907:907417]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 22:38:15:958:958413]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 22:38:15:961:961414]:add device eb339658 index 1
+[2026-12-25 22:38:15:966:966414]:dl not exit ffufilelist
+[2026-12-25 22:38:15:970:970422]:Thread start,thread id 17,thread name eb339658
+[2026-12-25 22:38:16:000:000707]:start process id 10448 name cmd
+[2026-12-25 22:38:20:975:975791]:Thread stopped, thread id 17, thread name eb339658
+[2026-12-25 22:38:50:573:573929]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 22:38:50:620:620963]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 22:38:50:752:752388]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 22:38:50:804:804759]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 22:38:50:807:807762]:add device eb339658 index 1
+[2026-12-25 22:39:21:885:885215]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 22:39:21:933:933406]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 22:39:22:108:108289]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 22:39:22:158:158013]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 22:39:22:160:160518]:add device eb339658 index 1
+[2026-12-25 22:39:28:440:440780]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 22:39:28:486:486831]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 22:39:28:641:641201]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 22:39:28:694:694159]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 22:39:28:697:697154]:add device eb339658 index 1
+[2026-12-25 22:39:28:702:702597]:dl not exit ffufilelist
+[2026-12-25 22:39:28:703:703597]:Thread start,thread id 32,thread name eb339658
+[2026-12-25 22:39:28:723:723191]:start process id 46704 name cmd
+[2026-12-25 22:45:20:975:975522]:Thread stopped, thread id 32, thread name eb339658
+[2026-12-25 23:01:49:743:743366]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 23:01:49:803:803830]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 23:01:50:044:044123]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 23:01:50:096:096570]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 23:02:04:543:543734]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 23:02:04:593:593941]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 23:02:04:790:790506]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 23:04:38:772:772796]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 23:04:38:831:831761]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 23:04:38:940:940278]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 23:04:38:993:993239]:add device eb339658 index 1
+[2026-12-25 23:04:51:777:777313]:lsusb path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Qualcomm\fh_loader\lsusb.exe"
+[2026-12-25 23:04:51:826:826109]:ls ubs :Standard Serial over Bluetooth link (COM7)
+Standard Serial over Bluetooth link (COM9)
+
+[2026-12-25 23:04:51:989:989438]:Specified cast is not valid.:   at XiaoMiFlash.code.Utility.TreeViewUsbItem.AddPortNode(String HubPath, Int32 NumberOfPorts)
+[2026-12-25 23:04:52:044:044799]:FlashingDevice.flashDeviceList.Remove eb339658
+[2026-12-25 23:04:52:046:046808]:add device eb339658 index 1
+[2026-12-25 23:04:52:051:051842]:dl not exit ffufilelist
+[2026-12-25 23:04:52:052:052840]:Thread start,thread id 17,thread name eb339658
+[2026-12-25 23:04:52:072:072869]:start process id 55220 name cmd
+[2026-12-25 23:16:35:974:974166]:Thread stopped, thread id 17, thread name eb339658

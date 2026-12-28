@@ -1,0 +1,19 @@
+[2026-12-25 22:38:15:968:968413  eb339658]:MiFlash 2022.5.7.0
+[2026-12-25 22:38:15:969:969421  eb339658]:vboytest index:1
+[2026-12-25 22:38:15:973:973428  eb339658]:Thread id:18 Thread name:
+[2026-12-25 22:38:15:973:973428  eb339658]:image path:C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Stock ROMs\excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5\excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5\redmi
+[2026-12-25 22:38:15:974:974427  eb339658]:env android path:"C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Tools\MiFlash20220507\Source\ThirdParty\Google\Android"
+[2026-12-25 22:38:15:974:974427  eb339658]:script :C:\Users\7abhi\Downloads\Redmi Note 9 Pro Max\Stock ROMs\excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5\excalibur_in_global_images_V14.0.2.0.SJXINXM_20230410.0000.00_12.0_in_b0c86ab0b5\redmi\flash_all_lock.bat
+[2026-12-25 22:38:15:999:999708  eb339658]:Physical Memory Usage:4759552 Byte
+[2026-12-25 22:38:16:000:000707  eb339658]:start process id 10448 name cmd
+[2026-12-25 22:38:16:053:053206  eb339658]:info1:product: excalibur
+[2026-12-25 22:38:16:075:075203  eb339658]:info1:product: excalibur
+[2026-12-25 22:38:16:202:202601  eb339658]:info2:Erasing 'boot'                                     OKAY [  0.045s]
+[2026-12-25 22:38:16:203:203674  eb339658]:info2:Finished. Total time: 0.048s
+[2026-12-25 22:38:16:229:229093  eb339658]:info2:fastboot: error: cannot load 'C:\Users\7abhi\Downloads\Redmi': No such file or directory
+[2026-12-25 22:38:16:230:230085  eb339658]:info2:fastboot: error: cannot load 'C:\Users\7abhi\Downloads\Redmi': No such file or directory
+[2026-12-25 22:38:16:232:232083  eb339658]:info1:"Flash crclist error" 
+[2026-12-25 22:38:16:233:233083  eb339658]:info1:"Flash crclist error" 
+[2026-12-25 22:38:16:237:237085  eb339658]:begin FlashDone
+[2026-12-25 22:38:16:237:237085  eb339658]:error:fastboot: error: cannot load 'C:\Users\7abhi\Downloads\Redmi': No such file or directory
+[2026-12-25 22:38:16:237:237085  eb339658]:process exit.
